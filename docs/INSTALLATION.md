@@ -143,3 +143,7 @@ Each command you need should print a version. Continue with [Usage](USAGE.md).
 ## Update or remove
 
 To update, run `git pull` and copy the file again. To remove the skill from Claude Code, delete the `motion-from-reference` folder. In the app, remove it from your skills list.
+
+---
+
+Released under the [MIT License](../LICENSE) | منشور برخصة MIT

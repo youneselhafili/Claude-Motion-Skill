@@ -120,3 +120,7 @@ we have not used.
 ## Contribute a real demo
 
 Include the final video, the prompt, `timeline.json`, `theme.json` and `REPORT.md`, and confirm that you may publish every asset. See [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+---
+
+Released under the [MIT License](../LICENSE) | منشور برخصة MIT

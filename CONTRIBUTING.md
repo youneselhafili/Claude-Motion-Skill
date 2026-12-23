@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-**ملخص بالعربية:** افتح بلاغًا قبل التغييرات الكبيرة، واعمل على فرع مستقل، واجعل كل طلب دمج لموضوع واحد. عند تعديل README حدّث العربية والإنجليزية معًا. لا ترفع ملفات لا تملك حق نشرها، ولا تعرض رسمًا توضيحيًا على أنه نتيجة حقيقية.
+**ملخص بالعربية:** افتح بلاغًا قبل التغييرات الكبيرة، واعمل على فرع مستقل، واجعل كل طلب دمج لموضوع واحد. عند تعديل README حدّث العربية والإنجليزية معًا. لا ترفع ملفات لا تملك حق نشرها، ولا تعرض رسمًا توضيحيًا على أنه نتيجة حقيقية. المشروع منشور برخصة MIT، وبإرسال مساهمتك توافق على نشرها بالرخصة نفسها.
 
 </div>
 
@@ -10,7 +10,7 @@
 
 - For a typo or a broken link, open a pull request directly.
 - For a change to the skill's behaviour, [open an issue](https://github.com/youneselhafili/Claude-Motion-Skill/issues) first and describe the problem it solves.
-- The project has no license yet. If you need to know how your contribution will be licensed, ask in an issue before you submit it.
+- The project uses the [MIT License](LICENSE). By submitting a contribution, you agree to license it under the same terms.
 
 ## Report a problem
 

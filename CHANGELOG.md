@@ -10,15 +10,12 @@ Notable changes to Claude Motion Skill are recorded here. The skill's version is
 - README in English and Arabic.
 - Guides for installation, usage, architecture and examples.
 - SVG and Mermaid diagrams for the workflow, stages, rendering, analysis, audio, safe zones, easing, layers and right-to-left layout.
+- [MIT License](LICENSE), copyright 2026 Younes El Hafili.
 - Contribution guidelines and `.gitignore`.
 
 ### Changed
 
 - The project identity is now **Claude Motion Skill**.
-
-### Pending
-
-- A license has not been chosen.
 
 Versions before 3.0.0 were not published in this repository, so they have no entries here.
 

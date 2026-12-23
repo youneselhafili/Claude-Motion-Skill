@@ -18,7 +18,8 @@
   <a href="docs/USAGE.md">Use</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/EXAMPLES.md">Examples</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="CONTRIBUTING.md">Contribute</a> ·
+  <a href="LICENSE">MIT License</a>
 </p>
 
 ## Contents | المحتويات
@@ -594,6 +595,7 @@ Claude-Motion-Skill/
 ├── README.md                  This page
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
+├── LICENSE                    MIT License
 ├── .gitignore
 └── docs/
     ├── INSTALLATION.md
@@ -768,7 +770,6 @@ A saved template contains `STYLE.md`, `theme.json`, the engine, the scenes and a
 
 These are proposals, not promises, and have no dates:
 
-- [ ] Choose a license.
 - [ ] Add a real rendered demo with its project files and usage rights.
 - [ ] Offer an upload-ready package for the Claude app.
 - [ ] Add safe-zone guidance for square and landscape formats.
@@ -779,7 +780,6 @@ Ideas are welcome through [GitHub Issues](https://github.com/youneselhafili/Clau
 
 هذه مقترحات وليست وعودًا، ولا ترتبط بمواعيد:
 
-- اختيار ترخيص للمشروع.
 - إضافة عرض حقيقي منتَج بالمهارة مع ملفات مشروعه وحقوق استخدامه.
 - توفير حزمة جاهزة للرفع إلى تطبيق Claude.
 - إضافة إرشادات المناطق الآمنة للمقاسين المربع والأفقي.
@@ -804,11 +804,27 @@ Bug reports, documentation fixes, Arabic corrections and tested improvements to 
 
 ## 25. License | الترخيص
 
-**The license decision is pending.** No license has been chosen, so this repository does not currently grant permission to copy, modify or redistribute its contents beyond what GitHub's terms and applicable law allow. Ask the author before reusing it.
+Claude Motion Skill is released under the [MIT License](LICENSE). Copyright © 2026 Younes El Hafili.
+
+| You may | You must | Keep in mind |
+|---|---|---|
+| Use it privately or commercially | Include the copyright notice and the license text in copies or substantial portions | It comes "as is", without any warranty |
+| Copy, modify and redistribute it | | The author is not liable for claims or damages |
+| Sell or sublicense copies | | |
+
+The license covers this repository. FFmpeg, Playwright, Chromium, Whisper, fonts, music and reference videos have their own terms, and the MIT License gives you no rights to them. This table is a summary; the [LICENSE](LICENSE) file is the binding text.
 
 <div dir="rtl">
 
-**لم يُحسم قرار الترخيص بعد.** لم يُختر ترخيص للمشروع، لذلك لا يمنح المستودع حاليًا إذنًا بنسخ محتواه أو تعديله أو إعادة توزيعه خارج ما تسمح به شروط GitHub والقوانين المعمول بها. تواصل مع المؤلف قبل إعادة الاستخدام.
+مشروع Claude Motion Skill منشور بموجب [رخصة MIT](LICENSE). حقوق النشر © 2026 محفوظة لـ Younes El Hafili.
+
+| يحق لك | يجب عليك | انتبه إلى |
+|---|---|---|
+| استخدامه استخدامًا شخصيًا أو تجاريًا | إرفاق إشعار حقوق النشر ونص الرخصة مع النسخ أو الأجزاء الجوهرية منه | يُقدَّم المشروع «كما هو» دون أي ضمان |
+| نسخه وتعديله وإعادة توزيعه | | لا يتحمل المؤلف مسؤولية المطالبات أو الأضرار |
+| بيع نسخ منه أو منح ترخيص فرعي لها | | |
+
+تشمل الرخصة محتوى هذا المستودع فقط. أما FFmpeg وPlaywright وChromium وWhisper والخطوط والموسيقى والفيديوهات المرجعية فلها شروطها الخاصة، ولا تمنحك رخصة MIT أي حقوق فيها. هذا الجدول ملخص للتوضيح، والنص المعتمد هو ملف [LICENSE](LICENSE).
 
 </div>
 

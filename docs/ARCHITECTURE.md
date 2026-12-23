@@ -154,3 +154,7 @@ The final build must report zero geometry issues.
 ![Safe zones](images/safe-zones.svg)
 
 For 1080×1920, essential content stays within x 60–1020 and y 90–1650. The skill also says that platform controls cover about 120 px on the right, which begins near x = 960. The two ranges overlap, so keep critical text left of 960 where controls appear.
+
+---
+
+Released under the [MIT License](../LICENSE) | منشور برخصة MIT

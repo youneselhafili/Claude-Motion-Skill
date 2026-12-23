@@ -108,3 +108,7 @@ If you saved the template, point Claude to the `template/` folder. `NOVELTY.md` 
 ## If something goes wrong
 
 See [Troubleshooting](../README.md#troubleshooting).
+
+---
+
+Released under the [MIT License](../LICENSE) | منشور برخصة MIT
