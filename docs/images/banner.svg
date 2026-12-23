@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Claude Motion Skill</title>
+<desc id="d">Project banner. A square moves into place along the entrance easing curve defined by the skill.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1280" height="360" rx="20" fill="#1b1e29"/>
+<text x="64" y="140" font-size="62" fill="#eceae6" font-weight="700" text-anchor="start" >Claude Motion Skill</text>
+<text x="64" y="204" font-size="31" fill="#ff7500" font-weight="600" text-anchor="end" direction="rtl" xml:lang="ar" >مهارة صناعة الفيديو والموشن باستخدام Claude</text>
+<text x="64" y="268" font-size="25" fill="#b4b8c5" font-weight="400" text-anchor="start" >One reference video in. Its motion system out.</text>
+<text x="64" y="304" font-size="25" fill="#b4b8c5" font-weight="400" text-anchor="start" >Then new videos in that style, with every frame drawn by code.</text>
+<rect x="880" y="186" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.12"/>
+<rect x="993.0" y="125.7" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.14"/>
+<rect x="1035.6" y="103.0" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.19"/>
+<rect x="1051.2" y="94.7" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.28"/>
+<rect x="1057.2" y="91.5" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.41"/>
+<rect x="1059.3" y="90.4" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.57"/>
+<rect x="1059.9" y="90.0" width="150" height="150" rx="28" fill="none" stroke="#ff7500" stroke-width="3" opacity="0.77"/>
+<rect x="1060.0" y="90.0" width="150" height="150" rx="28" fill="#ff7500" stroke="#ff7500" stroke-width="3" opacity="1.00"/>
+<path d="M1114 135v60l50-30z" fill="#1b1e29"/>
+</svg>

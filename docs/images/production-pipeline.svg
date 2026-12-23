@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" width="1200" height="570" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Seven-stage workflow</title>
+<desc id="d">Scaffold, analyse, intake, beat sheet with approval gate, build, self-check with approval gate, render, and an optional template save.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1200" height="570" rx="20" fill="#1b1e29"/>
+<text x="48" y="62" font-size="32" fill="#eceae6" font-weight="700" text-anchor="start" >Seven stages, two approval gates</text>
+<text x="1152" y="62" font-size="28" fill="#b4b8c5" font-weight="600" text-anchor="start" direction="rtl" xml:lang="ar" >سبع مراحل وبوابتا موافقة</text>
+<rect x="48" y="104" width="252" height="164" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="68" y="148" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >1</text>
+<text x="100" y="147" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Scaffold</text>
+<text x="68" y="186" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Folders and scripts</text>
+<text x="280" y="224" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >إنشاء هيكل المشروع</text>
+<rect x="332" y="104" width="252" height="164" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="352" y="148" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >2</text>
+<text x="384" y="147" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Analyse</text>
+<text x="352" y="186" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Writes STYLE.md</text>
+<text x="564" y="224" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >تحليل الفيديو المرجعي</text>
+<rect x="616" y="104" width="252" height="164" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="636" y="148" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >3</text>
+<text x="668" y="147" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Intake</text>
+<text x="636" y="186" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Writes BRAND.md</text>
+<text x="848" y="224" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >جمع بيانات الهوية</text>
+<rect x="900" y="104" width="252" height="164" rx="16" fill="#303441" stroke="#ff7500" stroke-width="3" />
+<text x="920" y="148" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >4</text>
+<text x="952" y="147" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Beat sheet</text>
+<text x="920" y="186" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Writes timeline.json</text>
+<text x="1132" y="224" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >مخطط المشاهد والتوقيت</text>
+<rect x="920" y="253" width="212" height="32" rx="16" fill="#ff7500" />
+<text x="1026.0" y="276" font-size="18" fill="#1b1e29" font-weight="700" text-anchor="middle" >GATE: you approve</text>
+<rect x="48" y="350" width="252" height="164" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="68" y="394" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >5</text>
+<text x="100" y="393" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Build</text>
+<text x="68" y="432" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Composition code</text>
+<text x="280" y="470" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >بناء المشاهد</text>
+<rect x="332" y="350" width="252" height="164" rx="16" fill="#303441" stroke="#ff7500" stroke-width="3" />
+<text x="352" y="394" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >6</text>
+<text x="384" y="393" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Self-check</text>
+<text x="352" y="432" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Stills and audit</text>
+<text x="564" y="470" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >الفحص الذاتي</text>
+<rect x="352" y="499" width="212" height="32" rx="16" fill="#ff7500" />
+<text x="458.0" y="522" font-size="18" fill="#1b1e29" font-weight="700" text-anchor="middle" >GATE: you approve</text>
+<rect x="616" y="350" width="252" height="164" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="636" y="394" font-size="30" fill="#ff7500" font-weight="700" text-anchor="start" >7</text>
+<text x="668" y="393" font-size="25" fill="#eceae6" font-weight="650" text-anchor="start" >Render</text>
+<text x="636" y="432" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Final MP4</text>
+<text x="848" y="470" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >التصدير والتحقق</text>
+<line x1="303" y1="186" x2="329" y2="186" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="587" y1="186" x2="613" y2="186" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="871" y1="186" x2="897" y2="186" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="303" y1="432" x2="329" y2="432" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="587" y1="432" x2="613" y2="432" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M1026.0 288V318H174.0V345" fill="none" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="900" y="350" width="252" height="164" rx="16" fill="none" stroke="#5cc8be" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="920" y="393" font-size="25" fill="#5cc8be" font-weight="650" text-anchor="start" >Optional</text>
+<text x="920" y="432" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="start" >Save as a template</text>
+<text x="1132" y="470" font-size="20" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >حفظ القالب (اختياري)</text>
+<line x1="871" y1="432" x2="897" y2="432" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+</svg>

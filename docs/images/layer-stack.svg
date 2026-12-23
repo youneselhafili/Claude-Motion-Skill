@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Layer stack</title>
+<desc id="d">Five layers from top to bottom: grain and vignette, colour grade, graphics and type, assets, background.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1200" height="510" rx="20" fill="#1b1e29"/>
+<text x="48" y="62" font-size="32" fill="#eceae6" font-weight="700" text-anchor="start" >Layer stack, top to bottom</text>
+<text x="1152" y="62" font-size="26" fill="#b4b8c5" font-weight="600" text-anchor="start" direction="rtl" xml:lang="ar" >ترتيب الطبقات من الأعلى إلى الأسفل</text>
+<path d="M120 464L300 414H560L380 464Z" fill="#303441" stroke="#b4b8c5" stroke-width="2" fill-opacity=".92"/>
+<line x1="500" y1="439" x2="618" y2="439" stroke="#565c70" stroke-width="2" />
+<text x="634" y="446" font-size="23" fill="#eceae6" font-weight="600" text-anchor="start" >Background</text>
+<text x="1152" y="446" font-size="22" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >الخلفية</text>
+<path d="M120 390L300 340H560L380 390Z" fill="#303441" stroke="#b4b8c5" stroke-width="2" fill-opacity=".92"/>
+<line x1="500" y1="365" x2="618" y2="365" stroke="#565c70" stroke-width="2" />
+<text x="634" y="372" font-size="23" fill="#eceae6" font-weight="600" text-anchor="start" >Assets</text>
+<text x="1152" y="372" font-size="22" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >الصور والأيقونات</text>
+<path d="M120 316L300 266H560L380 316Z" fill="#ff7500" stroke="#eceae6" stroke-width="2" fill-opacity=".92"/>
+<line x1="500" y1="291" x2="618" y2="291" stroke="#565c70" stroke-width="2" />
+<text x="634" y="298" font-size="23" fill="#eceae6" font-weight="600" text-anchor="start" >Graphics and type</text>
+<text x="1152" y="298" font-size="22" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >الرسوم والنصوص</text>
+<path d="M120 242L300 192H560L380 242Z" fill="#303441" stroke="#b4b8c5" stroke-width="2" fill-opacity=".92"/>
+<line x1="500" y1="217" x2="618" y2="217" stroke="#565c70" stroke-width="2" />
+<text x="634" y="224" font-size="23" fill="#eceae6" font-weight="600" text-anchor="start" >Colour grade</text>
+<text x="1152" y="224" font-size="22" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >تدريج الألوان</text>
+<path d="M120 168L300 118H560L380 168Z" fill="#303441" stroke="#b4b8c5" stroke-width="2" fill-opacity=".92"/>
+<line x1="500" y1="143" x2="618" y2="143" stroke="#565c70" stroke-width="2" />
+<text x="634" y="150" font-size="23" fill="#eceae6" font-weight="600" text-anchor="start" >Grain and vignette</text>
+<text x="1152" y="150" font-size="22" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >الحبيبات وتعتيم الأطراف</text>
+</svg>

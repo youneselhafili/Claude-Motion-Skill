@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Rendering architecture</title>
+<desc id="d">Timeline and theme feed a frame-pure HTML composition. Playwright captures one still per frame in Chromium. ffmpeg combines frames with synthesised sound into an MP4.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1200" height="510" rx="20" fill="#1b1e29"/>
+<text x="48" y="62" font-size="32" fill="#eceae6" font-weight="700" text-anchor="start" >Rendering architecture</text>
+<text x="1152" y="62" font-size="28" fill="#b4b8c5" font-weight="600" text-anchor="start" direction="rtl" xml:lang="ar" >معمارية التصيير</text>
+<text x="48" y="116" font-size="18" fill="#ff7500" font-weight="700" text-anchor="start" >PICTURE</text>
+<rect x="48" y="132" width="246" height="124" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="68" y="172" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >Inputs</text>
+<text x="68" y="205" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >timeline.json</text>
+<text x="68" y="232" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >theme.json</text>
+<rect x="334" y="132" width="246" height="124" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="354" y="172" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >Composition</text>
+<text x="354" y="205" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >renderFrame(f)</text>
+<text x="354" y="232" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >HTML, CSS and JS</text>
+<rect x="620" y="132" width="246" height="124" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="640" y="172" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >Chromium</text>
+<text x="640" y="205" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Playwright takes</text>
+<text x="640" y="232" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >one still per frame</text>
+<rect x="906" y="132" width="246" height="124" rx="16" fill="#303441" stroke="#565c70" stroke-width="2" />
+<text x="926" y="172" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >Frame sequence</text>
+<text x="926" y="205" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Numbered images</text>
+<text x="926" y="232" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >at target size</text>
+<line x1="297" y1="194" x2="331" y2="194" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="583" y1="194" x2="617" y2="194" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="869" y1="194" x2="903" y2="194" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<text x="48" y="326" font-size="18" fill="#5cc8be" font-weight="700" text-anchor="start" >SOUND</text>
+<rect x="48" y="342" width="246" height="124" rx="16" fill="#303441" stroke="#5cc8be" stroke-width="2" />
+<text x="68" y="382" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >Cue sheet</text>
+<text x="68" y="415" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >SFX times from</text>
+<text x="68" y="442" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >timeline.json</text>
+<rect x="334" y="342" width="246" height="124" rx="16" fill="#303441" stroke="#5cc8be" stroke-width="2" />
+<text x="354" y="382" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >SFX synthesis</text>
+<text x="354" y="415" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Web Audio offline</text>
+<text x="354" y="442" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >or ffmpeg tones</text>
+<rect x="620" y="342" width="246" height="124" rx="16" fill="#303441" stroke="#ff7500" stroke-width="2" />
+<text x="640" y="382" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >ffmpeg</text>
+<text x="640" y="415" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Encode and mix</text>
+<text x="640" y="442" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >voice goes in last</text>
+<rect x="906" y="342" width="246" height="124" rx="16" fill="#303441" stroke="#ff7500" stroke-width="2" />
+<text x="926" y="382" font-size="22" fill="#eceae6" font-weight="650" text-anchor="start" >final.mp4</text>
+<text x="926" y="415" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >H.264 CRF 17</text>
+<text x="926" y="442" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >AAC audio</text>
+<line x1="171" y1="259" x2="171" y2="338" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="297" y1="404" x2="331" y2="404" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="583" y1="404" x2="617" y2="404" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<line x1="869" y1="404" x2="903" y2="404" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M1029 259V298H743V337" fill="none" stroke="#b4b8c5" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>
