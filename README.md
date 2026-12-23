@@ -13,10 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip"><img src="docs/images/download-for-claude.svg" alt="Download for Claude" width="280"></a>
-</p>
-
-<p align="center">
   <a href="Claude-motion-skill.md">Read the skill</a> ·
   <a href="docs/INSTALLATION.md">Install</a> ·
   <a href="docs/USAGE.md">How to Use</a> ·
@@ -25,10 +21,6 @@
   <a href="docs/EXAMPLES.md">Examples</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
   <a href="LICENSE">MIT License</a>
-</p>
-
-<p align="center" dir="rtl">
-  <a href="https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip"><img src="docs/images/download-for-claude-ar.svg" alt="تنزيل المهارة لـ Claude" width="280"></a>
 </p>
 
 <p align="center" dir="rtl">
