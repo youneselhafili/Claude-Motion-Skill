@@ -4,7 +4,7 @@
 
 <div dir="rtl">
 
-**ملخص بالعربية:** التثبيت خطوتان منفصلتان. الأولى إضافة المهارة إلى Claude: انسخ `Claude-motion-skill.md` إلى المجلد `motion-from-reference` باسم `SKILL.md`. والثانية تثبيت أدوات الإنتاج: FFmpeg وPlaywright وChromium، وأضف Whisper إذا احتجت إلى تفريغ الصوت. عند الرفع إلى تطبيق Claude استخدم نسخة دون سطر `version`.
+**ملخص بالعربية:** التثبيت خطوتان منفصلتان. الأولى إضافة المهارة إلى Claude: انسخ `Claude-motion-skill.md` إلى المجلد `motion-from-reference` باسم `SKILL.md`. والثانية تثبيت أدوات الإنتاج: FFmpeg وPlaywright وChromium، وأضف Whisper إذا احتجت إلى تفريغ الصوت. لتطبيق Claude [نزّل ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) وارفعه كما هو.
 
 </div>
 
@@ -54,29 +54,16 @@ Reference: [Claude Code skills documentation](https://code.claude.com/docs/en/sk
 
 ### Claude on the web or desktop
 
-The app accepts a ZIP that contains the skill folder. Its validator rejects the top-level `version` field, which Claude Code ignores. Build a copy without that one line; the original file stays as it is.
+1. [Download the ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip). Do not extract it.
+2. Follow [Install in Claude](USAGE.md#install-claude-app), which covers uploading, turning the skill on and testing it.
 
-macOS or Linux:
+To build the same ZIP from the source, run this in a clone of the repository. It needs Python 3.9 or later and nothing else:
 
 ```bash
-mkdir -p build/motion-from-reference
-sed '/^version: /d' Claude-motion-skill.md > build/motion-from-reference/SKILL.md
-(cd build && zip -r motion-from-reference.zip motion-from-reference)
+python3 scripts/build_skill_zip.py
 ```
 
-Windows PowerShell 7:
-
-```powershell
-New-Item -ItemType Directory -Force build\motion-from-reference
-Get-Content Claude-motion-skill.md | Where-Object { $_ -notmatch '^version: ' } | Set-Content build\motion-from-reference\SKILL.md
-Compress-Archive -Force build\motion-from-reference build\motion-from-reference.zip
-```
-
-Then, in Claude:
-
-1. Turn on code execution and file creation.
-2. Open **Plugins**, choose **Add**, then **Upload plugin**, and select the ZIP. If your sidebar shows **Customize**, open **Skills** there and choose **Upload a skill**.
-3. Make sure the skill is turned on.
+The result is `dist/claude-motion-skill-for-claude.zip`. The script never changes `Claude-motion-skill.md`. In the packaged copy it moves the `version` field under `metadata`, because Claude's uploader rejects a top-level `version`; the instructions stay identical.
 
 Organization settings may limit uploads. Reference: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 

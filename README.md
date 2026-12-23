@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip"><img src="docs/images/download-for-claude.svg" alt="Download for Claude" width="280"></a>
+</p>
+
+<p align="center">
   <a href="Claude-motion-skill.md">Read the skill</a> ·
   <a href="docs/INSTALLATION.md">Install</a> ·
   <a href="docs/USAGE.md">How to Use</a> ·
@@ -21,6 +25,10 @@
   <a href="docs/EXAMPLES.md">Examples</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
   <a href="LICENSE">MIT License</a>
+</p>
+
+<p align="center" dir="rtl">
+  <a href="https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip"><img src="docs/images/download-for-claude-ar.svg" alt="تنزيل المهارة لـ Claude" width="280"></a>
 </p>
 
 <p align="center" dir="rtl">
@@ -310,17 +318,17 @@ New-Item -ItemType Directory -Force "$HOME\.claude\skills\motion-from-reference"
 Copy-Item Claude-motion-skill.md "$HOME\.claude\skills\motion-from-reference\SKILL.md"
 ```
 
-**Claude on the web or desktop.** Upload a ZIP of the skill folder. The uploader rejects the skill's top-level `version` field, so the ZIP needs a copy without that line. [docs/INSTALLATION.md](docs/INSTALLATION.md#claude-app) has the exact commands.
+**Claude on the web or desktop.** [Download the ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) and upload it as it is. The [How to Use guide](docs/USAGE.md#install-claude-app) shows where to upload it and how to test it.
 
 **OpenAI Codex.** The same file works as a Codex skill in `~/.agents/skills/motion-from-reference/SKILL.md`. See [Use the skill with Claude and Codex](docs/CLAUDE-AND-CODEX.md).
 
 <div dir="rtl">
 
-**في Claude Code:** انسخ المستودع بالأوامر أعلاه، ثم ضع ملف المهارة في المجلد <code dir="ltr">~/.claude/skills/motion-from-reference</code> باسم `SKILL.md`. يجب أن يكون اسم الملف مطابقًا تمامًا، وإلا فلن يتعرّف Claude Code عليه.
+**في Claude Code:** انسخ المستودع بالأوامر أعلاه، ثم ضع ملف المهارة في المجلد <code dir="ltr">&#126;/.claude/skills/motion-from-reference</code> باسم `SKILL.md`. يجب أن يكون اسم الملف مطابقًا تمامًا، وإلا فلن يتعرّف Claude Code عليه.
 
-**في تطبيق Claude على الويب أو سطح المكتب:** ارفع مجلد المهارة مضغوطًا بصيغة ZIP. ترفض صفحة الرفع الحقل `version` الموجود في أعلى الملف، لذلك تحتاج إلى نسخة منه دون هذا السطر. الأوامر الدقيقة في [دليل التثبيت](docs/INSTALLATION.md#claude-app).
+**في تطبيق Claude على الويب أو سطح المكتب:** [نزّل ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) وارفعه كما هو. يوضح [دليل الاستخدام](docs/USAGE.md#install-claude-app-ar) مكان الرفع وطريقة التجربة.
 
-**في OpenAI Codex:** يمكن استخدام الملف نفسه بوضعه في <code dir="ltr">~/.agents/skills/motion-from-reference/SKILL.md</code>. راجع [دليل الاستخدام مع Claude وCodex](docs/CLAUDE-AND-CODEX.md).
+**في OpenAI Codex:** يمكن استخدام الملف نفسه بوضعه في <code dir="ltr">&#126;/.agents/skills/motion-from-reference/SKILL.md</code>. راجع [دليل الاستخدام مع Claude وCodex](docs/CLAUDE-AND-CODEX.md).
 
 </div>
 
@@ -613,6 +621,9 @@ Claude-Motion-Skill/
 ├── CHANGELOG.md
 ├── LICENSE                    MIT License
 ├── .gitignore
+├── .github/                   Release workflow and release notes
+├── scripts/
+│   └── build_skill_zip.py     Builds the ZIP for Claude
 └── docs/
     ├── INSTALLATION.md
     ├── USAGE.md
@@ -694,7 +705,7 @@ A saved template contains `STYLE.md`, `theme.json`, the engine, the scenes and a
 | Problem | Likely cause | What to do |
 |---|---|---|
 | `/motion-from-reference` is missing | Wrong folder or filename | The path must end in `motion-from-reference/SKILL.md`; run `/reload-skills` |
-| Upload to the Claude app fails | Top-level `version` field | Use the upload copy from the [installation guide](docs/INSTALLATION.md#claude-app) |
+| Upload to the Claude app fails | Wrong ZIP, or a hand-made one with the top-level `version` field | Use the [ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip); see [installation problems](docs/USAGE.md#installation-problems) |
 | Whisper crashes on Windows | Console text encoding | Set `PYTHONUTF8=1` before running it |
 | Almost no scene cuts found | Blur or whip transitions | Use 10 fps strips around several transitions |
 | Arabic letters appear separated | Text drawn on canvas, or a font without Arabic | Use DOM text and an installed Arabic font |
@@ -708,7 +719,7 @@ A saved template contains `STYLE.md`, `theme.json`, the engine, the scenes and a
 | المشكلة | السبب المرجّح | الحل |
 |---|---|---|
 | الأمر <code dir="ltr">/motion-from-reference</code> غير موجود | خطأ في اسم المجلد أو الملف | يجب أن ينتهي المسار بـ <code dir="ltr">motion-from-reference/SKILL.md</code>، ثم نفّذ <code dir="ltr">/reload-skills</code> |
-| فشل الرفع إلى تطبيق Claude | وجود الحقل `version` في أعلى الملف | استخدم نسخة الرفع الموضحة في [دليل التثبيت](docs/INSTALLATION.md#claude-app) |
+| فشل الرفع إلى تطبيق Claude | ملف ZIP غير صحيح، أو ملف مُعدّ يدويًا فيه الحقل `version` في الأعلى | استخدم [ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip)، وراجع [مشكلات التثبيت](docs/USAGE.md#installation-problems-ar) |
 | توقف Whisper على Windows | ترميز نصوص الطرفية | اضبط <code dir="ltr">PYTHONUTF8=1</code> قبل التشغيل |
 | لم تُكتشف حدود المشاهد | انتقالات ضبابية أو خاطفة | استخدم شرائح بمعدل 10 لقطات في الثانية |
 | الحروف العربية منفصلة | رسم النص على canvas أو خط لا يدعم العربية | استخدم نص DOM وخطًا عربيًا مثبّتًا |
@@ -788,7 +799,6 @@ A saved template contains `STYLE.md`, `theme.json`, the engine, the scenes and a
 These are proposals, not promises, and have no dates:
 
 - [ ] Add a real rendered demo with its project files and usage rights.
-- [ ] Offer an upload-ready package for the Claude app.
 - [ ] Add safe-zone guidance for square and landscape formats.
 
 Ideas are welcome through [GitHub Issues](https://github.com/youneselhafili/Claude-Motion-Skill/issues).
@@ -798,7 +808,6 @@ Ideas are welcome through [GitHub Issues](https://github.com/youneselhafili/Clau
 هذه مقترحات وليست وعودًا، ولا ترتبط بمواعيد:
 
 - إضافة عرض حقيقي منتَج بالمهارة مع ملفات مشروعه وحقوق استخدامه.
-- توفير حزمة جاهزة للرفع إلى تطبيق Claude.
 - إضافة إرشادات المناطق الآمنة للمقاسين المربع والأفقي.
 
 نرحّب باقتراحاتك عبر [صفحة المشكلات والاقتراحات](https://github.com/youneselhafili/Claude-Motion-Skill/issues).
