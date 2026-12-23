@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 64" width="274" height="64" role="img" aria-labelledby="t" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">⬇️ Download ZIP</title>
+<rect width="274" height="64" rx="14" fill="#ff7500"/>
+<g transform="translate(22 11)">
+<path d="M4 0h19l11 11v27a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4z" fill="#1b1e29"/>
+<path d="M23 0v7a4 4 0 0 0 4 4h7z" fill="#ffb673"/>
+<path d="M10 3h4M14 7h4M10 11h4M14 15h4" stroke="#eceae6" stroke-width="3"/>
+<text x="17" y="36" text-anchor="middle" font-size="14" font-weight="800" fill="#eceae6">ZIP</text>
+</g>
+<text x="162" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1b1e29">⬇️ Download ZIP</text>
+</svg>
