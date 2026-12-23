@@ -16,6 +16,7 @@
   <a href="Claude-motion-skill.md">Read the skill</a> ·
   <a href="docs/INSTALLATION.md">Install</a> ·
   <a href="docs/USAGE.md">Use</a> ·
+  <a href="docs/CLAUDE-AND-CODEX.md">Claude and Codex</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/EXAMPLES.md">Examples</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
@@ -300,11 +301,15 @@ Copy-Item Claude-motion-skill.md "$HOME\.claude\skills\motion-from-reference\SKI
 
 **Claude on the web or desktop.** Upload a ZIP of the skill folder. The uploader rejects the skill's top-level `version` field, so the ZIP needs a copy without that line. [docs/INSTALLATION.md](docs/INSTALLATION.md#claude-app) has the exact commands.
 
+**OpenAI Codex.** The same file works as a Codex skill in `~/.agents/skills/motion-from-reference/SKILL.md`. See [Use the skill with Claude and Codex](docs/CLAUDE-AND-CODEX.md).
+
 <div dir="rtl">
 
 **في Claude Code:** انسخ المستودع بالأوامر أعلاه، ثم ضع ملف المهارة في المجلد <code dir="ltr">~/.claude/skills/motion-from-reference</code> باسم `SKILL.md`. يجب أن يكون اسم الملف مطابقًا تمامًا، وإلا فلن يتعرّف Claude Code عليه.
 
 **في تطبيق Claude على الويب أو سطح المكتب:** ارفع مجلد المهارة مضغوطًا بصيغة ZIP. ترفض صفحة الرفع الحقل `version` الموجود في أعلى الملف، لذلك تحتاج إلى نسخة منه دون هذا السطر. الأوامر الدقيقة في [دليل التثبيت](docs/INSTALLATION.md#claude-app).
+
+**في OpenAI Codex:** يمكن استخدام الملف نفسه بوضعه في <code dir="ltr">~/.agents/skills/motion-from-reference/SKILL.md</code>. راجع [دليل الاستخدام مع Claude وCodex](docs/CLAUDE-AND-CODEX.md).
 
 </div>
 
@@ -600,6 +605,7 @@ Claude-Motion-Skill/
 └── docs/
     ├── INSTALLATION.md
     ├── USAGE.md
+    ├── CLAUDE-AND-CODEX.md
     ├── ARCHITECTURE.md
     ├── EXAMPLES.md
     └── images/                SVG diagrams and illustrations
