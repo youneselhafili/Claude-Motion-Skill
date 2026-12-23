@@ -18,8 +18,8 @@
 
 ### Claude on the web or desktop
 
-1. Open the [latest release](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest).
-2. Under **Assets**, download **`claude-motion-skill-for-claude.zip`**, or use this [direct download link](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip). Do not extract or rename it, and do not choose "Source code".
+1. Open the [project page](../README.md) and click the orange **Download** button, or use this [direct download link](../downloads/claude-motion-skill-for-claude.zip?raw=true).
+2. Keep the file `claude-motion-skill-for-claude.zip` as it is. Do not extract or rename it. GitHub's own **Code > Download ZIP** gives you the whole repository, which Claude cannot install.
 3. Open [Claude](https://claude.ai) in a browser, or the desktop app.
 4. Go to **Settings > Capabilities** and turn on **Code execution and file creation**. Skills need it.
 5. Click **Plugins** in the sidebar, choose **Add**, then **Upload plugin**, and select the ZIP. If your sidebar shows **Customize** instead, go to **Customize > Skills**, click **+**, then **Create skill** and **Upload a skill**.
@@ -42,14 +42,14 @@ macOS or Linux:
 
 ```bash
 mkdir -p ~/.claude/skills
-curl -fL -o /tmp/claude-motion-skill.zip https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip
+curl -fL -o /tmp/claude-motion-skill.zip https://github.com/youneselhafili/Claude-Motion-Skill/raw/main/downloads/claude-motion-skill-for-claude.zip
 unzip -o /tmp/claude-motion-skill.zip -d ~/.claude/skills
 ```
 
 Windows PowerShell:
 
 ```powershell
-Invoke-WebRequest https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip -OutFile "$env:TEMP\claude-motion-skill.zip"
+Invoke-WebRequest https://github.com/youneselhafili/Claude-Motion-Skill/raw/main/downloads/claude-motion-skill-for-claude.zip -OutFile "$env:TEMP\claude-motion-skill.zip"
 Expand-Archive -Force "$env:TEMP\claude-motion-skill.zip" "$HOME\.claude\skills"
 ```
 
@@ -164,7 +164,7 @@ If you saved the template, point Claude to the `template/` folder. `NOVELTY.md` 
 
 [الشرح بالعربية](#installation-problems-ar)
 
-Start with the quick fix, because it solves most cases: download `claude-motion-skill-for-claude.zip` again from the [latest release](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest) and upload that file without opening or renaming it. The steps below also help if you build your own ZIP.
+Start with the quick fix, because it solves most cases: [download `claude-motion-skill-for-claude.zip`](../downloads/claude-motion-skill-for-claude.zip?raw=true) again and upload that file without opening or renaming it. The steps below also help if you build your own ZIP.
 
 A correct ZIP contains exactly this:
 
@@ -178,11 +178,11 @@ To see what is inside a ZIP, run `unzip -l claude-motion-skill-for-claude.zip` o
 
 ### "Plugin failed validation"
 
-**Likely cause:** Claude rejected the contents of the ZIP. This is a general message, and Claude's help pages do not explain it. With this skill, the usual reasons are uploading GitHub's "Source code" ZIP, or a hand-made ZIP that still has the top-level `version` line.
+**Likely cause:** Claude rejected the contents of the ZIP. This is a general message, and Claude's help pages do not explain it. With this skill, the usual reasons are uploading the whole repository from GitHub's **Code > Download ZIP**, or a hand-made ZIP that still has the top-level `version` line.
 
 1. Read any detail shown with the message.
 2. Check that the file you chose is `claude-motion-skill-for-claude.zip`.
-3. Download it again from the release and upload it.
+3. Download it again with the button and upload it.
 4. If you made your own ZIP, compare it with the four sections that follow.
 
 **Check:** the upload finishes and `motion-from-reference` appears in your list.
@@ -281,8 +281,8 @@ For rendering, fonts, sound and timing, see [Troubleshooting](../README.md#troub
 
 ### Claude على الويب أو سطح المكتب
 
-1. افتح صفحة [أحدث إصدار](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest).
-2. من قسم **Assets** نزّل الملف `claude-motion-skill-for-claude.zip`، أو استخدم [رابط التنزيل المباشر](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip). لا تفك ضغطه ولا تغيّر اسمه، ولا تختر «Source code».
+1. افتح [صفحة المشروع](../README.md) واضغط الزر البرتقالي **تحميل**، أو استخدم [رابط التنزيل المباشر](../downloads/claude-motion-skill-for-claude.zip?raw=true).
+2. اترك الملف `claude-motion-skill-for-claude.zip` كما هو، فلا تفك ضغطه ولا تغيّر اسمه. أما خيار GitHub ‏**Code** ثم **Download ZIP** فينزّل المستودع كاملًا، ولا يستطيع Claude تثبيته.
 3. افتح [Claude](https://claude.ai) في المتصفح أو افتح تطبيق سطح المكتب.
 4. ادخل إلى **Settings** ثم **Capabilities** وفعّل خيار **Code execution and file creation**، فالمهارات تحتاج إليه.
 5. اضغط **Plugins** في الشريط الجانبي، ثم **Add**، ثم **Upload plugin**، واختر ملف ZIP. إذا كان الشريط يعرض **Customize** بدلًا منه، فافتح **Customize** ثم **Skills**، واضغط علامة الزائد، ثم **Create skill** ثم **Upload a skill**.
@@ -307,17 +307,17 @@ For rendering, fonts, sound and timing, see [Troubleshooting](../README.md#troub
 
 ## مشكلات التثبيت
 
-ابدأ بالحل السريع لأنه يكفي في معظم الحالات: نزّل `claude-motion-skill-for-claude.zip` من جديد من [أحدث إصدار](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest) وارفعه دون فتحه أو تغيير اسمه. وتفيدك الخطوات التالية أيضًا إذا كنت تُعدّ ملف ZIP بنفسك.
+ابدأ بالحل السريع لأنه يكفي في معظم الحالات: [نزّل `claude-motion-skill-for-claude.zip`](../downloads/claude-motion-skill-for-claude.zip?raw=true) من جديد وارفعه دون فتحه أو تغيير اسمه. وتفيدك الخطوات التالية أيضًا إذا كنت تُعدّ ملف ZIP بنفسك.
 
 يجب أن يحتوي الملف على مجلد واحد اسمه `motion-from-reference` وبداخله `SKILL.md` فقط. لمعرفة المحتوى نفّذ <code dir="ltr">unzip -l claude-motion-skill-for-claude.zip</code> على macOS أو Linux، أو افتح الملف في مستكشف الملفات على Windows.
 
 ### رسالة «Plugin failed validation»
 
-**السبب المرجّح:** رفض Claude محتوى الملف. هذه رسالة عامة لا تشرحها صفحات المساعدة. وأكثر الأسباب شيوعًا مع هذه المهارة رفع ملف «Source code» من GitHub، أو ملف أعددته يدويًا وما زال فيه سطر `version` في الأعلى.
+**السبب المرجّح:** رفض Claude محتوى الملف. هذه رسالة عامة لا تشرحها صفحات المساعدة. وأكثر الأسباب شيوعًا مع هذه المهارة رفع المستودع كاملًا من خيار **Code** ثم **Download ZIP** في GitHub، أو ملف أعددته يدويًا وما زال فيه سطر `version` في الأعلى.
 
 1. اقرأ أي تفاصيل تظهر مع الرسالة.
 2. تأكد من أنك اخترت الملف `claude-motion-skill-for-claude.zip`.
-3. نزّله من جديد من صفحة الإصدار وارفعه.
+3. نزّله من جديد بزر التحميل وارفعه.
 4. إذا أعددت الملف بنفسك، فقارنه بالأقسام الأربعة التالية.
 
 **التحقق:** يكتمل الرفع وتظهر `motion-from-reference` في قائمتك.

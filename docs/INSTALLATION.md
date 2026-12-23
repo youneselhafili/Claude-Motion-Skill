@@ -4,7 +4,7 @@
 
 <div dir="rtl">
 
-**ملخص بالعربية:** التثبيت خطوتان منفصلتان. الأولى إضافة المهارة إلى Claude: انسخ `Claude-motion-skill.md` إلى المجلد `motion-from-reference` باسم `SKILL.md`. والثانية تثبيت أدوات الإنتاج: FFmpeg وPlaywright وChromium، وأضف Whisper إذا احتجت إلى تفريغ الصوت. لتطبيق Claude [نزّل ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) وارفعه كما هو.
+**ملخص بالعربية:** التثبيت خطوتان منفصلتان. الأولى إضافة المهارة إلى Claude: انسخ `Claude-motion-skill.md` إلى المجلد `motion-from-reference` باسم `SKILL.md`. والثانية تثبيت أدوات الإنتاج: FFmpeg وPlaywright وChromium، وأضف Whisper إذا احتجت إلى تفريغ الصوت. لتطبيق Claude [نزّل ملف ZIP الجاهز](../downloads/claude-motion-skill-for-claude.zip?raw=true) وارفعه كما هو.
 
 </div>
 
@@ -20,6 +20,16 @@ cd Claude-Motion-Skill
 Without Git, open the repository page, choose **Code**, then **Download ZIP**, and extract it.
 
 ## 2. Add the skill to Claude
+
+The three tools need the same instructions but accept different packaging:
+
+| Tool | What to install | Top-level `version` field |
+|---|---|---|
+| Claude on the web or desktop | The ready-to-use ZIP | Rejected on upload, so the ZIP keeps the version under `metadata` |
+| Claude Code | `Claude-motion-skill.md` renamed to `SKILL.md`, or the extracted ZIP | Ignored |
+| Codex | `Claude-motion-skill.md` renamed to `SKILL.md`, or the extracted ZIP | Accepted by the tested version |
+
+This page covers Claude. For Codex, see [Use the skill with Claude and Codex](CLAUDE-AND-CODEX.md#codex).
 
 <a id="claude-code"></a>
 
@@ -54,7 +64,7 @@ Reference: [Claude Code skills documentation](https://code.claude.com/docs/en/sk
 
 ### Claude on the web or desktop
 
-1. [Download the ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip). Do not extract it.
+1. [Download the ready-to-use ZIP](../downloads/claude-motion-skill-for-claude.zip?raw=true). Do not extract it.
 2. Follow [Install in Claude](USAGE.md#install-claude-app), which covers uploading, turning the skill on and testing it.
 
 To build the same ZIP from the source, run this in a clone of the repository. It needs Python 3.9 or later and nothing else:
@@ -63,7 +73,7 @@ To build the same ZIP from the source, run this in a clone of the repository. It
 python3 scripts/build_skill_zip.py
 ```
 
-The result is `dist/claude-motion-skill-for-claude.zip`. The script never changes `Claude-motion-skill.md`. In the packaged copy it moves the `version` field under `metadata`, because Claude's uploader rejects a top-level `version`; the instructions stay identical.
+The result is `downloads/claude-motion-skill-for-claude.zip`. The script never changes `Claude-motion-skill.md`. In the packaged copy it moves the `version` field under `metadata`, because Claude's uploader rejects a top-level `version`; the instructions stay identical.
 
 Organization settings may limit uploads. Reference: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 

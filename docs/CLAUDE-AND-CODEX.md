@@ -7,7 +7,7 @@
 | Tool | Where the file goes | How to call it |
 |---|---|---|
 | Claude Code | `~/.claude/skills/motion-from-reference/SKILL.md` | `/motion-from-reference` |
-| Claude on the web or desktop | Upload the [ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) | Type `/` and pick it, or describe the task |
+| Claude on the web or desktop | Upload the [ready-to-use ZIP](../downloads/claude-motion-skill-for-claude.zip?raw=true) | Type `/` and pick it, or describe the task |
 | Codex CLI, IDE extension and desktop app | `~/.agents/skills/motion-from-reference/SKILL.md` | `$motion-from-reference` in the CLI and IDE extension |
 
 First, get the file:
@@ -45,7 +45,7 @@ If the command is missing, run `/reload-skills`.
 
 ## Claude on the web or desktop
 
-The skill runs in the cloud here, so nothing is copied to your computer. [Download the ready-to-use ZIP](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) and [upload it](USAGE.md#install-claude-app). Turn the skill on, attach your reference video to a chat and describe the video you want.
+The skill runs in the cloud here, so nothing is copied to your computer. [Download the ready-to-use ZIP](../downloads/claude-motion-skill-for-claude.zip?raw=true) and [upload it](USAGE.md#install-claude-app). Turn the skill on, attach your reference video to a chat and describe the video you want.
 
 The cloud environment may lack Chromium, FFmpeg or Whisper. If the render cannot run there, use Claude Code or Codex on your computer.
 
@@ -103,7 +103,7 @@ Official documentation: [Claude Code skills](https://code.claude.com/docs/en/ski
 | الأداة | مكان الملف | طريقة الاستدعاء |
 |---|---|---|
 | Claude Code | <code dir="ltr">&#126;/.claude/skills/motion-from-reference/SKILL.md</code> | <code dir="ltr">/motion-from-reference</code> |
-| Claude على الويب أو سطح المكتب | ارفع [ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) | اكتب <code dir="ltr">/</code> واختره، أو صِف المهمة |
+| Claude على الويب أو سطح المكتب | ارفع [ملف ZIP الجاهز](../downloads/claude-motion-skill-for-claude.zip?raw=true) | اكتب <code dir="ltr">/</code> واختره، أو صِف المهمة |
 | Codex في الطرفية أو المحرر أو سطح المكتب | <code dir="ltr">&#126;/.agents/skills/motion-from-reference/SKILL.md</code> | <code dir="ltr">$motion-from-reference</code> في الطرفية والمحرر |
 
 ### مع Claude Code
@@ -115,7 +115,7 @@ Official documentation: [Claude Code skills](https://code.claude.com/docs/en/ski
 
 ### مع Claude على الويب أو سطح المكتب
 
-تعمل المهارة هنا في السحابة. [نزّل ملف ZIP الجاهز](https://github.com/youneselhafili/Claude-Motion-Skill/releases/latest/download/claude-motion-skill-for-claude.zip) و[ارفعه](USAGE.md#install-claude-app-ar) وفعّل المهارة، ثم أرفق الفيديو المرجعي بالمحادثة وصِف ما تريد. قد لا تتوفر في السحابة أدوات مثل Chromium أو FFmpeg، وعندها استخدم Claude Code أو Codex على جهازك.
+تعمل المهارة هنا في السحابة. [نزّل ملف ZIP الجاهز](../downloads/claude-motion-skill-for-claude.zip?raw=true) و[ارفعه](USAGE.md#install-claude-app-ar) وفعّل المهارة، ثم أرفق الفيديو المرجعي بالمحادثة وصِف ما تريد. قد لا تتوفر في السحابة أدوات مثل Chromium أو FFmpeg، وعندها استخدم Claude Code أو Codex على جهازك.
 
 ### مع Codex
 

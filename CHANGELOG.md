@@ -2,9 +2,7 @@
 
 Notable changes to Claude Motion Skill are recorded here. The skill's version is the `version` field in [Claude-motion-skill.md](Claude-motion-skill.md).
 
-## [Unreleased]
-
-## [3.0.0] - 2026-12-23
+## 3.0.0 - 2026-12-23
 
 ### Added
 
@@ -14,7 +12,7 @@ Notable changes to Claude Motion Skill are recorded here. The skill's version is
 - Guide in English and Arabic for using the skill with Claude and OpenAI Codex.
 - SVG and Mermaid diagrams for the workflow, stages, rendering, analysis, audio, safe zones, easing, layers and right-to-left layout.
 - [MIT License](LICENSE), copyright 2026 Younes El Hafili.
-- Ready-to-use ZIP for Claude, built by `scripts/build_skill_zip.py` and attached to each release.
+- Ready-to-use ZIP for Claude in `downloads/`, built by `scripts/build_skill_zip.py`, with English and Arabic download buttons in the README.
 - Installation steps and installation troubleshooting in the How to Use guide, in English and Arabic.
 - Contribution guidelines and `.gitignore`.
 
@@ -23,6 +21,3 @@ Notable changes to Claude Motion Skill are recorded here. The skill's version is
 - The project identity is now **Claude Motion Skill**.
 
 Versions before 3.0.0 were not published in this repository, so they have no entries here.
-
-[Unreleased]: https://github.com/youneselhafili/Claude-Motion-Skill/compare/v3.0.0...main
-[3.0.0]: https://github.com/youneselhafili/Claude-Motion-Skill/releases/tag/v3.0.0
