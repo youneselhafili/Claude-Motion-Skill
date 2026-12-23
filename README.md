@@ -15,12 +15,23 @@
 <p align="center">
   <a href="Claude-motion-skill.md">Read the skill</a> ·
   <a href="docs/INSTALLATION.md">Install</a> ·
-  <a href="docs/USAGE.md">Use</a> ·
+  <a href="docs/USAGE.md">How to Use</a> ·
   <a href="docs/CLAUDE-AND-CODEX.md">Claude and Codex</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/EXAMPLES.md">Examples</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
   <a href="LICENSE">MIT License</a>
+</p>
+
+<p align="center" dir="rtl">
+  <a href="Claude-motion-skill.md">اقرأ المهارة</a> ·
+  <a href="docs/INSTALLATION.md">التثبيت</a> ·
+  <a href="docs/USAGE.md">طريقة الاستخدام</a> ·
+  <a href="docs/CLAUDE-AND-CODEX.md">Claude وCodex</a> ·
+  <a href="docs/ARCHITECTURE.md">المعمارية</a> ·
+  <a href="docs/EXAMPLES.md">الأمثلة</a> ·
+  <a href="CONTRIBUTING.md">المساهمة</a> ·
+  <a href="LICENSE">رخصة MIT</a>
 </p>
 
 ## Contents | المحتويات
