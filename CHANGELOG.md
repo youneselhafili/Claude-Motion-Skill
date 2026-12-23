@@ -9,6 +9,7 @@ Notable changes to Claude Motion Skill are recorded here. The skill's version is
 - `Claude-motion-skill.md`, skill version 3.0.0, with its original instructions unchanged. The internal identifier remains `motion-from-reference`.
 - README in English and Arabic.
 - Guides for installation, usage, architecture and examples.
+- Guide in English and Arabic for using the skill with Claude and OpenAI Codex.
 - SVG and Mermaid diagrams for the workflow, stages, rendering, analysis, audio, safe zones, easing, layers and right-to-left layout.
 - [MIT License](LICENSE), copyright 2026 Younes El Hafili.
 - Contribution guidelines and `.gitignore`.
