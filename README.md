@@ -35,9 +35,9 @@
 </p>
 
 <p align="center">
-  <a href="downloads/claude-motion-skill-for-claude.zip?raw=true"><img src="docs/images/download-zip.svg" alt="Download ZIP" width="240"></a>
+  <a href="https://youneselhafili.github.io/Claude-Motion-Skill/"><img src="docs/images/download.svg" alt="Download" width="240"></a>
   &nbsp;
-  <a href="downloads/claude-motion-skill-for-claude.zip?raw=true"><img src="docs/images/download-zip-ar.svg" alt="تحميل ZIP" width="240"></a>
+  <a href="https://youneselhafili.github.io/Claude-Motion-Skill/"><img src="docs/images/download-ar.svg" alt="تحميل" width="240"></a>
 </p>
 
 ## Contents | المحتويات
