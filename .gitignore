@@ -8,5 +8,6 @@ node_modules/
 __pycache__/
 .venv/
 
-# Upload package built by docs/INSTALLATION.md
+# Generated upload packages
 /build/
+/dist/

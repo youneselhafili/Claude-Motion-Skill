@@ -1,0 +1,40 @@
+name: Skill package
+
+on:
+  pull_request:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_skill_zip.py
+      - run: sha256sum dist/claude-motion-skill-for-claude.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/claude-motion-skill-for-claude.zip
+          archive: false
+          if-no-files-found: error
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_skill_zip.py "$TAG"
+      - run: >-
+          gh release create "$TAG" dist/claude-motion-skill-for-claude.zip
+          --verify-tag --latest
+          --title "Claude Motion Skill $TAG"
+          --notes-file ".github/release-notes/$TAG.md"

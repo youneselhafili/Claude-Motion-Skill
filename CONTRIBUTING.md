@@ -42,6 +42,22 @@ Include the stage where it happened, your operating system, how you installed th
 - Do not add benchmarks, badges or features that cannot be verified.
 - Store images in `docs/images/`, use relative paths and write alternative text.
 
+## Publish a release
+
+For maintainers. The release version is always the skill's `version` field, using [semantic versioning](https://semver.org/).
+
+1. In a pull request, update `version` in `Claude-motion-skill.md`, move the changelog entries under the new version, and add `.github/release-notes/vX.Y.Z.md`.
+2. Merge it into `main`.
+3. Tag that commit and push the tag:
+
+   ```bash
+   git switch main && git pull
+   git tag vX.Y.Z
+   git push origin vX.Y.Z
+   ```
+
+The `Skill package` workflow then builds and checks the ZIP and publishes the release. It stops if the tag does not match the skill's version. The ZIP keeps the same filename in every release, so the "latest" download link never changes.
+
 ## Checklist
 
 - [ ] Links and images work on GitHub.
