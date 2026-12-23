@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 676" width="1200" height="676" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Illustrative beat sheet</title>
+<desc id="d">Illustration, not rendered output. Four beats of a ten-second Arabic reel: hook, two explain beats and a closing line, with a proportional time bar.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1200" height="676" rx="20" fill="#1b1e29"/>
+<text x="48" y="62" font-size="32" fill="#eceae6" font-weight="700" text-anchor="start" >Example beat sheet: 10-second reel</text>
+<text x="1152" y="62" font-size="28" fill="#ff7500" font-weight="700" text-anchor="start" direction="rtl" xml:lang="ar" >مثال توضيحي</text>
+<rect x="66" y="100" width="216" height="384" rx="10" fill="#242836" stroke="#565c70" stroke-width="2" />
+<text x="166" y="166" font-size="30" fill="#eceae6" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar" >القراءة تبدأ</text>
+<text x="166" y="208" font-size="34" fill="#ff7500" font-weight="800" text-anchor="middle" direction="rtl" xml:lang="ar" >بصفحة</text>
+<rect x="124" y="276" width="84" height="108" rx="6" fill="#eceae6" stroke="#1b1e29" stroke-width="2" />
+<rect x="138" y="296" width="56" height="6" rx="3" fill="#ff7500" />
+<rect x="138" y="316" width="56" height="6" rx="3" fill="#565c70" />
+<rect x="138" y="336" width="36" height="6" rx="3" fill="#565c70" />
+<text x="174" y="522" font-size="22" fill="#eceae6" font-weight="650" text-anchor="middle" >hook</text>
+<text x="174" y="552" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="middle" >0.0 to 3.0 s</text>
+<rect x="350" y="100" width="216" height="384" rx="10" fill="#242836" stroke="#565c70" stroke-width="2" />
+<text x="450" y="166" font-size="30" fill="#eceae6" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar" >صفحة واحدة</text>
+<text x="450" y="208" font-size="34" fill="#ff7500" font-weight="800" text-anchor="middle" direction="rtl" xml:lang="ar" >كل يوم</text>
+<rect x="408" y="276" width="84" height="108" rx="6" fill="#8d92a3" stroke="#1b1e29" stroke-width="2" />
+<rect x="420" y="266" width="84" height="108" rx="6" fill="#eceae6" stroke="#1b1e29" stroke-width="2" />
+<rect x="434" y="286" width="56" height="6" rx="3" fill="#ff7500" />
+<rect x="434" y="306" width="56" height="6" rx="3" fill="#565c70" />
+<rect x="434" y="326" width="36" height="6" rx="3" fill="#565c70" />
+<text x="458" y="522" font-size="22" fill="#eceae6" font-weight="650" text-anchor="middle" >explain-1</text>
+<text x="458" y="552" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="middle" >3.0 to 5.2 s</text>
+<rect x="634" y="100" width="216" height="384" rx="10" fill="#242836" stroke="#565c70" stroke-width="2" />
+<text x="734" y="166" font-size="30" fill="#eceae6" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar" >ثم صفحة</text>
+<text x="734" y="208" font-size="34" fill="#ff7500" font-weight="800" text-anchor="middle" direction="rtl" xml:lang="ar" >بعدها</text>
+<rect x="692" y="276" width="84" height="108" rx="6" fill="#8d92a3" stroke="#1b1e29" stroke-width="2" />
+<rect x="704" y="266" width="84" height="108" rx="6" fill="#8d92a3" stroke="#1b1e29" stroke-width="2" />
+<rect x="716" y="256" width="84" height="108" rx="6" fill="#8d92a3" stroke="#1b1e29" stroke-width="2" />
+<rect x="728" y="246" width="84" height="108" rx="6" fill="#eceae6" stroke="#1b1e29" stroke-width="2" />
+<rect x="742" y="266" width="56" height="6" rx="3" fill="#ff7500" />
+<rect x="742" y="286" width="56" height="6" rx="3" fill="#565c70" />
+<rect x="742" y="306" width="36" height="6" rx="3" fill="#565c70" />
+<text x="742" y="522" font-size="22" fill="#eceae6" font-weight="650" text-anchor="middle" >explain-2</text>
+<text x="742" y="552" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="middle" >5.2 to 7.4 s</text>
+<rect x="918" y="100" width="216" height="384" rx="10" fill="#242836" stroke="#565c70" stroke-width="2" />
+<text x="1018" y="166" font-size="30" fill="#eceae6" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar" >ابدأ</text>
+<text x="1018" y="208" font-size="34" fill="#ff7500" font-weight="800" text-anchor="middle" direction="rtl" xml:lang="ar" >الليلة</text>
+<path d="M1018 296c-22-18-52-18-72-8v96c20-10 50-10 72 8c22-18 52-18 72-8v-96c-20-10-50-10-72 8z" fill="#eceae6"/>
+<line x1="1018" y1="296" x2="1018" y2="392" stroke="#ff7500" stroke-width="4" />
+<text x="1026" y="522" font-size="22" fill="#eceae6" font-weight="650" text-anchor="middle" >closing</text>
+<text x="1026" y="552" font-size="20" fill="#b4b8c5" font-weight="400" text-anchor="middle" >7.4 to 10.0 s</text>
+<rect x="48.0" y="582" width="327.2" height="26" rx="6" fill="#ff7500" />
+<rect x="379.2" y="582" width="238.9" height="26" rx="6" fill="#303441" />
+<rect x="622.1" y="582" width="238.9" height="26" rx="6" fill="#303441" />
+<rect x="865.0" y="582" width="283.0" height="26" rx="6" fill="#5cc8be" />
+<text x="48" y="646" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Illustration drawn by hand in SVG. It shows how beats divide time; it is not a frame rendered by the skill.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 604" width="1200" height="604" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Tahoma, Arial, sans-serif">
+<title id="t">Mirroring rules for Arabic</title>
+<desc id="d">Illustration. In the Arabic layout the text and the battery swap sides, but the battery terminal and fill direction do not flip.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4b8c5"/></marker></defs>
+<rect width="1200" height="604" rx="20" fill="#1b1e29"/>
+<text x="48" y="62" font-size="32" fill="#eceae6" font-weight="700" text-anchor="start" >What mirrors in Arabic, and what does not</text>
+<text x="1152" y="104" font-size="25" fill="#b4b8c5" font-weight="600" text-anchor="start" direction="rtl" xml:lang="ar" >ما الذي ينعكس في العربية وما الذي يبقى كما هو</text>
+<rect x="48" y="136" width="536" height="280" rx="16" fill="#303441" />
+<text x="72" y="176" font-size="20" fill="#b4b8c5" font-weight="600" text-anchor="start" >Left to right (English)</text>
+<rect x="616" y="136" width="536" height="280" rx="16" fill="#303441" />
+<text x="640" y="176" font-size="20" fill="#b4b8c5" font-weight="600" text-anchor="start" >Right to left (Arabic)</text>
+<text x="76" y="254" font-size="34" fill="#eceae6" font-weight="700" text-anchor="start" >Charging now</text>
+<text x="76" y="294" font-size="21" fill="#b4b8c5" font-weight="400" text-anchor="start" >example reading</text>
+<rect x="376" y="220" width="150" height="76" rx="12" fill="none" stroke="#eceae6" stroke-width="5" />
+<rect x="532" y="242" width="12" height="32" rx="4" fill="#eceae6" />
+<rect x="386" y="230" width="78" height="56" rx="6" fill="#ff7500" />
+<text x="1124" y="254" font-size="34" fill="#eceae6" font-weight="700" text-anchor="start" direction="rtl" xml:lang="ar" >يشحن الآن</text>
+<text x="1124" y="294" font-size="21" fill="#b4b8c5" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >قراءة للتوضيح</text>
+<rect x="644" y="220" width="150" height="76" rx="12" fill="none" stroke="#eceae6" stroke-width="5" />
+<rect x="800" y="242" width="12" height="32" rx="4" fill="#eceae6" />
+<rect x="654" y="230" width="78" height="56" rx="6" fill="#ff7500" />
+<text x="76" y="376" font-size="21" fill="#eceae6" font-weight="400" text-anchor="start" >Settings → Battery</text>
+<text x="644" y="376" font-size="21" fill="#eceae6" font-weight="400" text-anchor="start" >Settings → Battery</text>
+<text x="48" y="462" font-size="22" fill="#ff7500" font-weight="600" text-anchor="start" >Mirrors: text alignment and layout order.</text>
+<text x="48" y="496" font-size="22" fill="#5cc8be" font-weight="600" text-anchor="start" >Stays: battery terminal, fill direction and left-to-right menu paths.</text>
+<text x="1152" y="536" font-size="21" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >ينعكس: محاذاة النص وترتيب العناصر.</text>
+<text x="1152" y="570" font-size="21" fill="#eceae6" font-weight="400" text-anchor="start" direction="rtl" xml:lang="ar" >يبقى: طرف البطارية واتجاه التعبئة ومسارات القوائم الإنجليزية.</text>
+<text x="48" y="570" font-size="19" fill="#b4b8c5" font-weight="400" text-anchor="start" >Illustration, not rendered output</text>
+</svg>
