@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the ZIP that people upload to Claude.
 
-Usage: python3 scripts/build_skill_zip.py [expected-version]
+Usage: python3 scripts/build_skill_zip.py
 
 Reads Claude-motion-skill.md, never writes to it. The only difference in the
 packaged SKILL.md is that the top-level `version` field, which Claude's uploader
@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "Claude-motion-skill.md"
-OUTPUT = ROOT / "dist" / "claude-motion-skill-for-claude.zip"
+OUTPUT = ROOT / "downloads" / "claude-motion-skill-for-claude.zip"
 ALLOWED = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
 
 
@@ -61,10 +61,6 @@ def package(source):
 def main():
     source = SOURCE.read_bytes().decode("utf-8")
     name, version, skill = package(source)
-    if len(sys.argv) > 1:
-        check(sys.argv[1].removeprefix("v") == version,
-              f"release {sys.argv[1]} does not match skill version {version}")
-
     OUTPUT.parent.mkdir(exist_ok=True)
     # A fixed date and no compression give the same bytes on every machine.
     entry = zipfile.ZipInfo(f"{name}/SKILL.md", (1980, 1, 1, 0, 0, 0))
